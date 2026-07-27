@@ -21,8 +21,18 @@ function displayasks(){
         li.innerHTML=
 
         task+
-        " <button onclick='deleteTask("+index+")'>Delete</button>">;
+        " <button onclick='deleteTask("+index+")'>Delete</button>";
+
+        list.appendChild(li);
 
 
-    }
+    });
+
+    document.getElementById("counter").innerHTML=tasks.length;
+
+}
+
+function deleteTask(index){
+    tasks.splice(index,1);
+    displayTasks();
 }
